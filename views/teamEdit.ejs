@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Edit Team</h1>
+    <form action="/team/<%= leagueId %>/<%= team.id %>/edit" method="POST">
+        <label for="city">City:</label>
+        <input type="text" id="city" name="city" value="<%= team.city %>">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" value="<%= team.name %>">
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

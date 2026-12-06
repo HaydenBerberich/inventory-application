@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <h1>Edit League</h1>
+        <a href="/">Back</a>
+        <form action="/league/<%= leagueId %>/edit" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" value="<%= league.name %>" name="name" id="name">
+            <button type="submit">Submit</button>
+        </form>
+    </body>
+    </html>
+</body>
+</html>

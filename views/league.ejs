@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <h1>League Info</h1>
+        <a href="/">Home</a>
+        <h2><%= league.name %></h2>
+        <a href="/team/<%= league.id %>/new">Add Team</a>
+        <ul>
+            <% teams.forEach(team => { %>
+                <li>
+                    <%= team.city + ' ' + team.name %>
+                    <button><a href="/team/<%= league.id %>/<%= team.id %>/edit">Edit</a></button>
+                    <form action="/team/<%= league.id %>/<%= team.id %>/delete" method="POST">
+                        <button type="submit">Delete</button>
+                    </form>
+                </li>
+            <% }) %>
+        </ul>
+    </body>
+    </html>
+</body>
+</html>

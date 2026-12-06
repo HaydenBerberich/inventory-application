@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Sport League Manager</h1>
+    <h2>Leagues</h2>
+    <ul>
+        <% leagues.forEach(league => { %>
+            <li>
+                <a href="/league/<%= league.id %>"><%= league.name %></a>
+                <button><a href="/league/<%= league.id %>/edit">Edit</a></button>
+                <form action="/league/<%= league.id %>/delete" method="POST">
+                    <button type="submit">Delete</button>
+                </form>
+            </li>
+        <% }); %>
+    </ul>
+    <a href="/league/new">Add League</a><br>
+</body>
+</html>
